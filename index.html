@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Descubre la FP de Mecatrónica Industrial: una formación para conectar mecánica, electrónica y automatización.">
+  <title>FP Mecatrónica Industrial | Diseña el futuro</title>
+  <style>
+    :root {
+      --ink: #172828;
+      --muted: #596c68;
+      --paper: #f5f6ef;
+      --white: #fff;
+      --lime: #d7f25f;
+      --line: #dce3d8;
+      --dark: #112925;
+      --radius: 22px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font-family: Arial, Helvetica, sans-serif; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; }
+    button { font: inherit; }
+    a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #6b942d; outline-offset: 4px; }
+    .wrap { width: min(1200px, calc(100% - 64px)); margin: 0 auto; }
+    .site-header { position: relative; z-index: 3; background: var(--paper); }
+    .nav { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 30px; border-bottom: 1px solid var(--line); }
+    .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-size: 15px; font-weight: 800; letter-spacing: -.04em; }
+    .brand-mark { width: 35px; height: 35px; display: grid; place-items: center; background: var(--ink); color: var(--lime); border-radius: 10px; font-size: 21px; }
+    .nav-links { display: flex; align-items: center; gap: 34px; }
+    .nav-links a { font-size: 13px; font-weight: 700; text-decoration: none; }
+    .nav-links a:not(.nav-cta):hover { text-decoration: underline; text-underline-offset: 5px; }
+    .nav-cta { padding: 13px 19px; border: 1px solid var(--ink); border-radius: 8px; }
+    .menu-toggle { display: none; padding: 9px 12px; border: 1px solid var(--ink); border-radius: 8px; color: var(--ink); background: transparent; cursor: pointer; }
+    .hero { display: grid; grid-template-columns: 1fr 1fr; gap: 46px; align-items: center; padding: 70px 0 74px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 9px; margin: 0 0 22px; color: #53665b; font-size: 11px; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+    .eyebrow::before { content: ""; width: 8px; height: 8px; background: #87a939; border-radius: 50%; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { max-width: 650px; margin-bottom: 25px; font-size: clamp(48px, 5.7vw, 78px); line-height: .99; letter-spacing: -.065em; }
+    h1 span { color: #789544; }
+    .hero-copy > p:not(.eyebrow) { max-width: 480px; color: var(--muted); font-size: 17px; line-height: 1.7; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 31px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; gap: 20px; min-height: 54px; padding: 0 22px; border: 1px solid var(--ink); border-radius: 9px; background: var(--ink); color: var(--white); font-size: 13px; font-weight: 700; text-decoration: none; transition: transform .2s, background .2s; }
+    .button:hover { transform: translateY(-2px); background: #29443d; }
+    .button.secondary { color: var(--ink); background: transparent; }
+    .button.secondary:hover { background: #e8eee1; }
+    .hero-note { display: flex; align-items: center; gap: 10px; margin-top: 33px; color: #6a7b71; font-size: 12px; }
+    .hero-note span { color: #72913d; font-size: 18px; }
+    .hero-art { position: relative; overflow: hidden; min-height: 460px; border-radius: 24px; background: #dce7d7; }
+    .hero-art svg { display: block; width: 100%; height: 100%; min-height: 460px; }
+    .art-label { position: absolute; right: 22px; bottom: 22px; left: 22px; display: flex; justify-content: space-between; align-items: center; gap: 15px; padding: 16px 18px; border: 1px solid rgba(255,255,255,.55); border-radius: 12px; background: rgba(245,248,238,.88); }
+    .art-label strong { display: block; font-size: 13px; }
+    .art-label small { display: block; margin-top: 5px; color: var(--muted); font-size: 11px; }
+    .art-label .arrow { display: grid; place-items: center; width: 36px; height: 36px; flex: 0 0 auto; border-radius: 50%; background: var(--lime); font-size: 19px; }
+    .strip { padding: 22px 0; background: var(--dark); color: #ebf2e7; }
+    .strip-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .strip p { margin: 0; color: #aebfb4; font-size: 12px; }
+    .strip-items { display: flex; flex-wrap: wrap; gap: 28px; font-size: 12px; font-weight: 700; }
+    .strip-items span::before { content: "+"; margin-right: 9px; color: var(--lime); }
+    .section { padding: 110px 0; }
+    .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 30px; margin-bottom: 42px; }
+    .section-heading h2, .about h2, .cta h2 { margin-bottom: 0; font-size: clamp(37px, 4vw, 55px); line-height: 1.08; letter-spacing: -.055em; }
+    .section-heading > p { max-width: 365px; margin: 0; color: var(--muted); font-size: 15px; line-height: 1.7; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card { min-height: 260px; padding: 28px; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
+    .card-top { display: flex; justify-content: space-between; align-items: start; margin-bottom: 55px; }
+    .icon { display: grid; place-items: center; width: 47px; height: 47px; border-radius: 12px; background: #edf4dc; color: #587d2a; font-size: 23px; }
+    .card-number { color: #9bab9f; font-size: 12px; }
+    .card h3 { margin-bottom: 10px; font-size: 19px; letter-spacing: -.03em; }
+    .card p { margin-bottom: 0; color: var(--muted); font-size: 14px; line-height: 1.65; }
+    .about-section { background: #e9eee4; }
+    .about { display: grid; grid-template-columns: .9fr 1.1fr; gap: 100px; align-items: start; }
+    .about-intro p:not(.eyebrow) { max-width: 440px; margin: 22px 0 0; color: var(--muted); line-height: 1.7; }
+    .steps { border-top: 1px solid #cbd6c9; }
+    .step { display: grid; grid-template-columns: 45px 1fr; gap: 14px; padding: 25px 0; border-bottom: 1px solid #cbd6c9; }
+    .step > span { color: #759644; font-size: 12px; font-weight: 700; }
+    .step h3 { margin-bottom: 8px; font-size: 18px; letter-spacing: -.025em; }
+    .step p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.6; }
+    .faq-layout { display: grid; grid-template-columns: .8fr 1.2fr; gap: 80px; }
+    .faq-layout h2 { margin: 0; font-size: clamp(37px, 4vw, 55px); line-height: 1.08; letter-spacing: -.055em; }
+    .faq-list { border-top: 1px solid var(--line); }
+    details { border-bottom: 1px solid var(--line); }
+    summary { position: relative; padding: 23px 34px 23px 0; cursor: pointer; list-style: none; font-size: 15px; font-weight: 700; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; position: absolute; right: 3px; top: 18px; font-size: 25px; font-weight: 400; }
+    details[open] summary::after { content: "−"; }
+    details p { max-width: 600px; margin: 0 0 22px; color: var(--muted); font-size: 14px; line-height: 1.7; }
+    .cta { padding: 70px; border-radius: 24px; background: var(--dark); color: white; }
+    .cta-inner { display: flex; align-items: end; justify-content: space-between; gap: 35px; }
+    .cta .eyebrow { color: #b6c8b9; }
+    .cta .eyebrow::before { background: var(--lime); }
+    .cta p:not(.eyebrow) { max-width: 550px; margin: 20px 0 0; color: #b8c9bd; line-height: 1.7; }
+    .cta .button { flex: 0 0 auto; border-color: var(--lime); background: var(--lime); color: var(--ink); }
+    .cta .button:hover { background: #e3fa83; }
+    .footer { padding: 50px 0 30px; }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 20px; border-top: 1px solid var(--line); padding-top: 26px; }
+    .footer p { margin: 0; color: var(--muted); font-size: 12px; }
+    @media (max-width: 850px) {
+      .hero { gap: 28px; }
+      .hero-art, .hero-art svg { min-height: 390px; }
+      .about, .faq-layout { gap: 45px; }
+      .cta { padding: 48px; }
+    }
+    @media (max-width: 700px) {
+      .wrap { width: min(100% - 40px, 1200px); }
+      .nav { min-height: 70px; }
+      .menu-toggle { display: block; }
+      .nav-links { display: none; position: absolute; top: 70px; right: 20px; left: 20px; align-items: stretch; gap: 0; padding: 10px 20px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); box-shadow: 0 12px 25px #17282818; }
+      .nav-links.is-open { display: flex; flex-direction: column; }
+      .nav-links a { padding: 15px 0; }
+      .nav-links .nav-cta { padding: 14px; margin: 4px 0 10px; text-align: center; }
+      .hero { grid-template-columns: 1fr; padding: 55px 0; }
+      .hero-art, .hero-art svg { min-height: 370px; }
+      .strip-inner { align-items: flex-start; flex-direction: column; }
+      .strip-items { gap: 12px 20px; }
+      .section { padding: 75px 0; }
+      .section-heading { display: block; }
+      .section-heading > p { margin-top: 18px; }
+      .cards { grid-template-columns: 1fr; }
+      .card { min-height: 0; }
+      .card-top { margin-bottom: 35px; }
+      .about, .faq-layout { grid-template-columns: 1fr; gap: 35px; }
+      .cta { padding: 35px 25px; }
+      .cta-inner { align-items: flex-start; flex-direction: column; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .button { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#inicio" aria-label="Mecatrónica, volver al inicio"><span class="brand-mark" aria-hidden="true">✳</span> MECATRÓNICA<span style="color:#789544">.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menú</button>
+      <nav class="nav-links" id="navigation" aria-label="Navegación principal">
+        <a href="#formacion">La formación</a>
+        <a href="#salidas">Tu futuro</a>
+        <a href="#preguntas">Preguntas frecuentes</a>
+        <a class="nav-cta" href="#descubre">Descubre el curso ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="wrap hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">FP de Mecatrónica Industrial</p>
+        <h1>El futuro se <span>construye</span> con tus manos.</h1>
+        <p>Combina mecánica, electrónica y automatización para dar vida a las máquinas que mueven el mundo.</p>
+        <div class="actions">
+          <a class="button" href="#formacion">Explora la formación <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="#salidas">Descubre tus salidas <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-note"><span aria-hidden="true">✳</span> Aprende haciendo. Crea lo que viene.</div>
+      </div>
+      <div class="hero-art">
+        <svg viewBox="0 0 600 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustración de un brazo robótico industrial">
+          <defs>
+            <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M 32 0 L 0 0 0 32" fill="none" stroke="#b8cbb5" stroke-width="1"/></pattern>
+            <linearGradient id="arm" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f8fbef"/><stop offset="1" stop-color="#a7bba7"/></linearGradient>
+          </defs>
+          <rect width="600" height="500" fill="#dce7d7"/>
+          <rect width="600" height="500" fill="url(#grid)" opacity=".7"/>
+          <circle cx="305" cy="210" r="160" fill="#c6d9bd"/>
+          <circle cx="305" cy="210" r="120" fill="none" stroke="#edf5e6" stroke-width="2" stroke-dasharray="5 8"/>
+          <path d="M100 388h400" stroke="#95ac96" stroke-width="2"/>
+          <path d="M195 371h190v17H195z" fill="#344e45"/>
+          <path d="M230 339h120l15 32H215z" fill="#718b79"/>
+          <path d="M259 318l8-83h61l8 83z" fill="#526f5d"/>
+          <rect x="248" y="306" width="100" height="35" rx="8" fill="#2c4a3e"/>
+          <path d="M269 239l-46-93 54-28 55 95z" fill="url(#arm)" stroke="#64816e" stroke-width="4"/>
+          <circle cx="300" cy="229" r="42" fill="#2c4a3e"/>
+          <circle cx="300" cy="229" r="25" fill="#c1d5bc"/>
+          <circle cx="300" cy="229" r="12" fill="#789789"/>
+          <path d="M240 101l127-31 16 53-126 31z" fill="url(#arm)" stroke="#64816e" stroke-width="4"/>
+          <circle cx="251" cy="126" r="36" fill="#35574a"/>
+          <circle cx="251" cy="126" r="20" fill="#cce0c4"/>
+          <circle cx="251" cy="126" r="9" fill="#769487"/>
+          <circle cx="371" cy="97" r="27" fill="#35574a"/>
+          <circle cx="371" cy="97" r="13" fill="#cce0c4"/>
+          <path d="M390 103l34 19-10 19-34-18z" fill="#617f6d"/>
+          <path d="M418 125l30 17-8 15-30-17z" fill="#2c4a3e"/>
+          <path d="M442 149l18 11-2 28-12-7 1-17-12-7zm-6 10l-13 13 3 19 11 6-1-20 11-11z" fill="#2c4a3e"/>
+          <circle cx="466" cy="205" r="5" fill="#8caf4d"/>
+          <path d="M466 216v42m-21-21h42" stroke="#8caf4d" stroke-width="2"/>
+          <text x="34" y="42" fill="#69836e" font-size="10" font-family="Arial, sans-serif" letter-spacing="2">TECNOLOGÍA EN MOVIMIENTO</text>
+          <text x="485" y="42" fill="#69836e" font-size="10" font-family="Arial, sans-serif" letter-spacing="2">01 / 03</text>
+        </svg>
+        <div class="art-label"><div><strong>Ideas que cobran vida</strong><small>Del diseño a la automatización</small></div><span class="arrow" aria-hidden="true">↗</span></div>
+      </div>
+    </section>
+
+    <div class="strip">
+      <div class="wrap strip-inner">
+        <p>Una formación, infinitas posibilidades.</p>
+        <div class="strip-items"><span>Mecánica</span><span>Electrónica</span><span>Automatización</span><span>Robótica</span></div>
+      </div>
+    </div>
+
+    <section class="section wrap" id="formacion">
+      <div class="section-heading">
+        <div><p class="eyebrow">Aprende a crear</p><h2>Una formación.<br>Muchas posibilidades.</h2></div>
+        <p>Descubre cómo se conectan las tecnologías que hacen funcionar la industria de hoy y de mañana.</p>
+      </div>
+      <div class="cards">
+        <article class="card"><div class="card-top"><span class="icon" aria-hidden="true">⚙</span><span class="card-number">01 / 03</span></div><h3>Mecánica en acción</h3><p>Conoce los componentes, mecanismos y sistemas que dan movimiento a las máquinas.</p></article>
+        <article class="card"><div class="card-top"><span class="icon" aria-hidden="true">⌁</span><span class="card-number">02 / 03</span></div><h3>Electrónica y control</h3><p>Explora circuitos, sensores y sistemas de control que conectan el mundo físico y el digital.</p></article>
+        <article class="card"><div class="card-top"><span class="icon" aria-hidden="true">✳</span><span class="card-number">03 / 03</span></div><h3>Automatización y robótica</h3><p>Aprende cómo se integran y mantienen sistemas capaces de hacer procesos más inteligentes.</p></article>
+      </div>
+    </section>
+
+    <section class="section about-section" id="salidas">
+      <div class="wrap about">
+        <div class="about-intro"><p class="eyebrow">Tu próximo paso</p><h2>Prepárate para<br>poner todo en marcha.</h2><p>La mecatrónica está detrás de muchas de las máquinas y procesos que utilizamos cada día. Con esta formación podrás desarrollar habilidades para participar en su mantenimiento y mejora.</p></div>
+        <div class="steps">
+          <div class="step"><span>01</span><div><h3>Instala y configura</h3><p>Comprende cómo se montan e integran los sistemas industriales.</p></div></div>
+          <div class="step"><span>02</span><div><h3>Detecta y resuelve</h3><p>Desarrolla una mirada técnica para diagnosticar averías y mantener equipos.</p></div></div>
+          <div class="step"><span>03</span><div><h3>Mejora los procesos</h3><p>Aplica tus conocimientos a entornos de automatización y producción.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap faq-layout" id="preguntas">
+      <div><p class="eyebrow">Resolvemos tus dudas</p><h2>Preguntas<br>frecuentes.</h2></div>
+      <div class="faq-list">
+        <details><summary>¿Qué es la mecatrónica industrial?</summary><p>Es una disciplina que combina mecánica, electrónica y control para trabajar con máquinas y sistemas automatizados.</p></details>
+        <details><summary>¿Para quién es esta formación?</summary><p>Para personas con curiosidad por la tecnología, las máquinas y la resolución práctica de problemas. Consulta con el centro los requisitos de acceso específicos.</p></details>
+        <details><summary>¿En qué puedo trabajar?</summary><p>Podrás orientar tu perfil hacia el montaje, mantenimiento y mejora de equipos y sistemas automatizados en distintos entornos industriales.</p></details>
+        <details><summary>¿Dónde puedo consultar el plan de estudios y la matrícula?</summary><p>El contenido, las modalidades, las fechas y los requisitos pueden variar. Consulta esta información directamente con el centro educativo que imparte el ciclo.</p></details>
+      </div>
+    </section>
+
+    <section class="wrap" id="descubre">
+      <div class="cta"><div class="cta-inner"><div><p class="eyebrow">Tu futuro empieza aquí</p><h2>Haz que las cosas<br>se muevan.</h2><p>Si te gusta entender cómo funcionan las cosas, la mecatrónica puede ser tu siguiente paso.</p></div><a class="button" href="#formacion">Descubre la formación <span aria-hidden="true">↗</span></a></div></div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true">✳</span> MECATRÓNICA<span style="color:#789544">.</span></a><p>Formación para quienes construyen el futuro.</p><p>FP de Mecatrónica Industrial</p></div></footer>
+  <script>
+    const menuButton = document.querySelector('.menu-toggle');
+    const navigation = document.querySelector('#navigation');
+
+    menuButton.addEventListener('click', () => {
+      const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
+      menuButton.setAttribute('aria-expanded', String(!isOpen));
+      navigation.classList.toggle('is-open', !isOpen);
+    });
+
+    navigation.addEventListener('click', (event) => {
+      if (event.target.closest('a')) {
+        menuButton.setAttribute('aria-expanded', 'false');
+        navigation.classList.remove('is-open');
+      }
+    });
+  </script>
+</body>
+</html>
