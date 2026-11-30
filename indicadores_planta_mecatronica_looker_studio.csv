@@ -1,0 +1,127 @@
+fecha,maquina,componente,turno,causa_parada,control_datos,tiempo_planificado_min,tiempo_parada_min,tiempo_operativo_min,ciclo_ideal_min_por_pieza,piezas_totales,piezas_buenas,piezas_retrabajo,piezas_rechazadas,tiempo_ideal_total_min,tiempo_ideal_buenas_min
+2026-11-02,MON-01,Actuador lineal,Mañana,Avería,OK,450,38,412,0.8,454,433,16,5,363.2,346.4
+2026-11-02,MON-01,Actuador lineal,Tarde,Ajuste,OK,450,13,437,0.8,499,480,13,6,399.2,384
+2026-11-02,ELE-02,Módulo de control,Mañana,Cambio de formato,OK,450,39,411,0.65,564,534,25,5,366.6,347.1
+2026-11-02,ELE-02,Módulo de control,Tarde,Avería,OK,450,14,436,0.65,590,572,10,8,383.5,371.8
+2026-11-02,ENS-03,Sensor industrial,Mañana,Cambio de formato,OK,450,28,422,1.1,343,332,9,2,377.3,365.2
+2026-11-02,ENS-03,Sensor industrial,Tarde,Ajuste,OK,450,67,383,1.1,337,330,4,3,370.7,363
+2026-11-03,MON-01,Actuador lineal,Mañana,Ajuste,OK,450,34,416,0.8,492,474,11,7,393.6,379.2
+2026-11-03,MON-01,Actuador lineal,Tarde,Falta de material,OK,450,23,427,0.8,477,453,19,5,381.6,362.4
+2026-11-03,ELE-02,Módulo de control,Mañana,Ajuste,OK,450,39,411,0.65,550,528,19,3,357.5,343.2
+2026-11-03,ELE-02,Módulo de control,Tarde,Ajuste,OK,450,30,420,0.65,544,520,18,6,353.6,338
+2026-11-03,ENS-03,Sensor industrial,Mañana,Avería,OK,450,51,399,1.1,314,302,9,3,345.4,332.2
+2026-11-03,ENS-03,Sensor industrial,Tarde,Ajuste,OK,450,13,437,1.1,369,361,6,2,405.9,397.1
+2026-11-04,MON-01,Actuador lineal,Mañana,Cambio de formato,OK,450,11,439,0.8,476,459,10,7,380.8,367.2
+2026-11-04,MON-01,Actuador lineal,Tarde,Ajuste,OK,450,54,396,0.8,433,417,13,3,346.4,333.6
+2026-11-04,ELE-02,Módulo de control,Mañana,Cambio de formato,OK,450,68,382,0.65,550,525,19,6,357.5,341.25
+2026-11-04,ELE-02,Módulo de control,Tarde,Falta de material,OK,450,68,382,0.65,492,472,13,7,319.8,306.8
+2026-11-04,ENS-03,Sensor industrial,Mañana,Ajuste,OK,450,28,422,1.1,338,322,11,5,371.8,354.2
+2026-11-04,ENS-03,Sensor industrial,Tarde,Cambio de formato,OK,450,21,429,1.1,373,356,12,5,410.3,391.6
+2026-11-05,MON-01,Actuador lineal,Mañana,Avería,OK,450,46,404,0.8,460,438,18,4,368,350.4
+2026-11-05,MON-01,Actuador lineal,Tarde,Avería,OK,450,23,427,0.8,479,456,16,7,383.2,364.8
+2026-11-05,ELE-02,Módulo de control,Mañana,Ajuste,OK,450,14,436,0.65,585,555,25,5,380.25,360.75
+2026-11-05,ELE-02,Módulo de control,Tarde,Cambio de formato,OK,450,23,427,0.65,586,559,22,5,380.9,363.35
+2026-11-05,ENS-03,Sensor industrial,Mañana,Falta de material,OK,450,28,422,1.1,349,337,9,3,383.9,370.7
+2026-11-05,ENS-03,Sensor industrial,Tarde,Falta de material,OK,450,26,424,1.1,359,346,10,3,394.9,380.6
+2026-11-06,MON-01,Actuador lineal,Mañana,Avería,OK,450,48,402,0.8,430,409,17,4,344,327.2
+2026-11-06,MON-01,Actuador lineal,Tarde,Cambio de formato,OK,450,63,387,0.8,468,444,17,7,374.4,355.2
+2026-11-06,ELE-02,Módulo de control,Mañana,Falta de material,OK,450,16,434,0.65,631,610,16,5,410.15,396.5
+2026-11-06,ELE-02,Módulo de control,Tarde,Cambio de formato,OK,450,70,380,0.65,506,489,14,3,328.9,317.85
+2026-11-06,ENS-03,Sensor industrial,Mañana,Ajuste,OK,450,40,410,1.1,354,342,8,4,389.4,376.2
+2026-11-06,ENS-03,Sensor industrial,Tarde,Avería,OK,450,45,405,1.1,316,309,6,1,347.6,339.9
+2026-11-09,MON-01,Actuador lineal,Mañana,Falta de material,OK,450,67,383,0.8,441,419,16,6,352.8,335.2
+2026-11-09,MON-01,Actuador lineal,Tarde,Cambio de formato,OK,450,58,392,0.8,417,397,15,5,333.6,317.6
+2026-11-09,ELE-02,Módulo de control,Mañana,Ajuste,OK,450,37,413,0.65,571,558,11,2,371.15,362.7
+2026-11-09,ELE-02,Módulo de control,Tarde,Falta de material,OK,450,15,435,0.65,594,574,13,7,386.1,373.1
+2026-11-09,ENS-03,Sensor industrial,Mañana,Avería,OK,450,34,416,1.1,355,338,14,3,390.5,371.8
+2026-11-09,ENS-03,Sensor industrial,Tarde,Avería,OK,450,34,416,1.1,312,298,10,4,343.2,327.8
+2026-11-10,MON-01,Actuador lineal,Mañana,Avería,OK,450,64,386,0.8,397,383,10,4,317.6,306.4
+2026-11-10,MON-01,Actuador lineal,Tarde,Ajuste,OK,450,46,404,0.8,414,396,13,5,331.2,316.8
+2026-11-10,ELE-02,Módulo de control,Mañana,Falta de material,OK,450,28,422,0.65,537,510,19,8,349.05,331.5
+2026-11-10,ELE-02,Módulo de control,Tarde,Avería,OK,450,59,391,0.65,556,533,16,7,361.4,346.45
+2026-11-10,ENS-03,Sensor industrial,Mañana,Falta de material,OK,450,16,434,1.1,374,356,15,3,411.4,391.6
+2026-11-10,ENS-03,Sensor industrial,Tarde,Ajuste,OK,450,27,423,1.1,337,322,12,3,370.7,354.2
+2026-11-11,MON-01,Actuador lineal,Mañana,Falta de material,OK,450,23,427,0.8,457,435,16,6,365.6,348
+2026-11-11,MON-01,Actuador lineal,Tarde,Cambio de formato,OK,450,42,408,0.8,492,478,8,6,393.6,382.4
+2026-11-11,ELE-02,Módulo de control,Mañana,Ajuste,OK,450,25,425,0.65,571,553,16,2,371.15,359.45
+2026-11-11,ELE-02,Módulo de control,Tarde,Avería,OK,450,22,428,0.65,581,571,8,2,377.65,371.15
+2026-11-11,ENS-03,Sensor industrial,Mañana,Ajuste,OK,450,11,439,1.1,374,362,8,4,411.4,398.2
+2026-11-11,ENS-03,Sensor industrial,Tarde,Falta de material,OK,450,37,413,1.1,325,312,11,2,357.5,343.2
+2026-11-12,MON-01,Actuador lineal,Mañana,Cambio de formato,OK,450,27,423,0.8,498,487,8,3,398.4,389.6
+2026-11-12,MON-01,Actuador lineal,Tarde,Cambio de formato,OK,450,45,405,0.8,469,450,16,3,375.2,360
+2026-11-12,ELE-02,Módulo de control,Mañana,Avería,OK,450,51,399,0.65,509,485,21,3,330.85,315.25
+2026-11-12,ELE-02,Módulo de control,Tarde,Falta de material,OK,450,13,437,0.65,604,578,24,2,392.6,375.7
+2026-11-12,ENS-03,Sensor industrial,Mañana,Cambio de formato,OK,450,63,387,1.1,312,303,7,2,343.2,333.3
+2026-11-12,ENS-03,Sensor industrial,Tarde,Cambio de formato,OK,450,48,402,1.1,325,311,11,3,357.5,342.1
+2026-11-13,MON-01,Actuador lineal,Mañana,Ajuste,OK,450,68,382,0.8,416,403,10,3,332.8,322.4
+2026-11-13,MON-01,Actuador lineal,Tarde,Falta de material,OK,450,16,434,0.8,501,486,8,7,400.8,388.8
+2026-11-13,ELE-02,Módulo de control,Mañana,Avería,OK,450,41,409,0.65,542,523,12,7,352.3,339.95
+2026-11-13,ELE-02,Módulo de control,Tarde,Ajuste,OK,450,45,405,0.65,531,511,16,4,345.15,332.15
+2026-11-13,ENS-03,Sensor industrial,Mañana,Ajuste,OK,450,43,407,1.1,342,335,5,2,376.2,368.5
+2026-11-13,ENS-03,Sensor industrial,Tarde,Cambio de formato,OK,450,51,399,1.1,343,325,15,3,377.3,357.5
+2026-11-16,MON-01,Actuador lineal,Mañana,Falta de material,OK,450,47,403,0.8,464,437,20,7,371.2,349.6
+2026-11-16,MON-01,Actuador lineal,Tarde,Cambio de formato,OK,450,33,417,0.8,443,435,6,2,354.4,348
+2026-11-16,ELE-02,Módulo de control,Mañana,Avería,OK,450,44,406,0.65,529,506,20,3,343.85,328.9
+2026-11-16,ELE-02,Módulo de control,Tarde,Ajuste,OK,450,16,434,0.65,580,548,24,8,377,356.2
+2026-11-16,ENS-03,Sensor industrial,Mañana,Avería,OK,450,40,410,1.1,346,336,5,5,380.6,369.6
+2026-11-16,ENS-03,Sensor industrial,Tarde,Falta de material,OK,450,29,421,1.1,353,336,16,1,388.3,369.6
+2026-11-17,MON-01,Actuador lineal,Mañana,Ajuste,OK,450,55,395,0.8,419,404,9,6,335.2,323.2
+2026-11-17,MON-01,Actuador lineal,Tarde,Cambio de formato,OK,450,63,387,0.8,432,415,11,6,345.6,332
+2026-11-17,ELE-02,Módulo de control,Mañana,Avería,OK,450,60,390,0.65,529,504,17,8,343.85,327.6
+2026-11-17,ELE-02,Módulo de control,Tarde,Falta de material,OK,450,59,391,0.65,550,521,21,8,357.5,338.65
+2026-11-17,ENS-03,Sensor industrial,Mañana,Falta de material,OK,450,53,397,1.1,335,324,7,4,368.5,356.4
+2026-11-17,ENS-03,Sensor industrial,Tarde,Ajuste,OK,450,64,386,1.1,319,311,6,2,350.9,342.1
+2026-11-18,MON-01,Actuador lineal,Mañana,Falta de material,OK,450,12,438,0.8,501,474,20,7,400.8,379.2
+2026-11-18,MON-01,Actuador lineal,Tarde,Ajuste,OK,450,41,409,0.8,491,472,17,2,392.8,377.6
+2026-11-18,ELE-02,Módulo de control,Mañana,Falta de material,OK,450,70,380,0.65,514,502,9,3,334.1,326.3
+2026-11-18,ELE-02,Módulo de control,Tarde,Falta de material,OK,450,55,395,0.65,542,528,11,3,352.3,343.2
+2026-11-18,ENS-03,Sensor industrial,Mañana,Falta de material,OK,450,13,437,1.1,335,324,9,2,368.5,356.4
+2026-11-18,ENS-03,Sensor industrial,Tarde,Falta de material,OK,450,51,399,1.1,338,329,6,3,371.8,361.9
+2026-11-19,MON-01,Actuador lineal,Mañana,Cambio de formato,OK,450,18,432,0.8,454,444,7,3,363.2,355.2
+2026-11-19,MON-01,Actuador lineal,Tarde,Ajuste,OK,450,14,436,0.8,499,491,6,2,399.2,392.8
+2026-11-19,ELE-02,Módulo de control,Mañana,Falta de material,OK,450,49,401,0.65,546,525,18,3,354.9,341.25
+2026-11-19,ELE-02,Módulo de control,Tarde,Falta de material,OK,450,51,399,0.65,586,567,12,7,380.9,368.55
+2026-11-19,ENS-03,Sensor industrial,Mañana,Ajuste,OK,450,60,390,1.1,324,309,12,3,356.4,339.9
+2026-11-19,ENS-03,Sensor industrial,Tarde,Ajuste,OK,450,57,393,1.1,327,311,12,4,359.7,342.1
+2026-11-20,MON-01,Actuador lineal,Mañana,Cambio de formato,OK,450,45,405,0.8,415,395,18,2,332,316
+2026-11-20,MON-01,Actuador lineal,Tarde,Ajuste,OK,450,13,437,0.8,501,487,10,4,400.8,389.6
+2026-11-20,ELE-02,Módulo de control,Mañana,Avería,OK,450,29,421,0.65,550,535,9,6,357.5,347.75
+2026-11-20,ELE-02,Módulo de control,Tarde,Avería,OK,450,24,426,0.65,588,576,8,4,382.2,374.4
+2026-11-20,ENS-03,Sensor industrial,Mañana,Falta de material,OK,450,44,406,1.1,352,336,15,1,387.2,369.6
+2026-11-20,ENS-03,Sensor industrial,Tarde,Falta de material,OK,450,36,414,1.1,345,335,5,5,379.5,368.5
+2026-11-23,MON-01,Actuador lineal,Mañana,Falta de material,OK,450,14,436,0.8,460,449,8,3,368,359.2
+2026-11-23,MON-01,Actuador lineal,Tarde,Cambio de formato,OK,450,20,430,0.8,502,491,7,4,401.6,392.8
+2026-11-23,ELE-02,Módulo de control,Mañana,Falta de material,OK,450,39,411,0.65,605,592,10,3,393.25,384.8
+2026-11-23,ELE-02,Módulo de control,Tarde,Ajuste,OK,450,53,397,0.65,537,519,15,3,349.05,337.35
+2026-11-23,ENS-03,Sensor industrial,Mañana,Avería,OK,450,32,418,1.1,314,301,12,1,345.4,331.1
+2026-11-23,ENS-03,Sensor industrial,Tarde,Falta de material,OK,450,69,381,1.1,289,278,10,1,317.9,305.8
+2026-11-24,MON-01,Actuador lineal,Mañana,Falta de material,OK,450,57,393,0.8,464,448,13,3,371.2,358.4
+2026-11-24,MON-01,Actuador lineal,Tarde,Ajuste,OK,450,40,410,0.8,473,454,14,5,378.4,363.2
+2026-11-24,ELE-02,Módulo de control,Mañana,Falta de material,OK,450,62,388,0.65,499,478,17,4,324.35,310.7
+2026-11-24,ELE-02,Módulo de control,Tarde,Ajuste,OK,450,22,428,0.65,612,585,23,4,397.8,380.25
+2026-11-24,ENS-03,Sensor industrial,Mañana,Falta de material,OK,450,44,406,1.1,307,294,9,4,337.7,323.4
+2026-11-24,ENS-03,Sensor industrial,Tarde,Falta de material,OK,450,27,423,1.1,323,309,11,3,355.3,339.9
+2026-11-25,MON-01,Actuador lineal,Mañana,Avería,OK,450,33,417,0.8,476,459,13,4,380.8,367.2
+2026-11-25,MON-01,Actuador lineal,Tarde,Falta de material,OK,450,66,384,0.8,435,417,16,2,348,333.6
+2026-11-25,ELE-02,Módulo de control,Mañana,Avería,OK,450,56,394,0.65,555,533,17,5,360.75,346.45
+2026-11-25,ELE-02,Módulo de control,Tarde,Ajuste,OK,450,38,412,0.65,532,517,10,5,345.8,336.05
+2026-11-25,ENS-03,Sensor industrial,Mañana,Cambio de formato,OK,450,50,400,1.1,339,326,9,4,372.9,358.6
+2026-11-25,ENS-03,Sensor industrial,Tarde,Cambio de formato,OK,450,48,402,1.1,344,337,5,2,378.4,370.7
+2026-11-26,MON-01,Actuador lineal,Mañana,Cambio de formato,OK,450,33,417,0.8,440,421,15,4,352,336.8
+2026-11-26,MON-01,Actuador lineal,Tarde,Avería,OK,450,52,398,0.8,457,445,7,5,365.6,356
+2026-11-26,ELE-02,Módulo de control,Mañana,Cambio de formato,OK,450,70,380,0.65,553,531,15,7,359.45,345.15
+2026-11-26,ELE-02,Módulo de control,Tarde,Avería,OK,450,57,393,0.65,570,544,22,4,370.5,353.6
+2026-11-26,ENS-03,Sensor industrial,Mañana,Cambio de formato,OK,450,67,383,1.1,302,295,5,2,332.2,324.5
+2026-11-26,ENS-03,Sensor industrial,Tarde,Avería,OK,450,59,391,1.1,331,318,8,5,364.1,349.8
+2026-11-27,MON-01,Actuador lineal,Mañana,Ajuste,OK,450,19,431,0.8,486,476,8,2,388.8,380.8
+2026-11-27,MON-01,Actuador lineal,Tarde,Falta de material,OK,450,22,428,0.8,494,475,17,2,395.2,380
+2026-11-27,ELE-02,Módulo de control,Mañana,Cambio de formato,OK,450,38,412,0.65,523,508,12,3,339.95,330.2
+2026-11-27,ELE-02,Módulo de control,Tarde,Falta de material,OK,450,21,429,0.65,593,580,10,3,385.45,377
+2026-11-27,ENS-03,Sensor industrial,Mañana,Avería,OK,450,10,440,1.1,370,359,10,1,407,394.9
+2026-11-27,ENS-03,Sensor industrial,Tarde,Ajuste,OK,450,35,415,1.1,318,308,6,4,349.8,338.8
+2026-11-30,MON-01,Actuador lineal,Mañana,Avería,OK,450,29,421,0.8,474,459,11,4,379.2,367.2
+2026-11-30,MON-01,Actuador lineal,Tarde,Ajuste,OK,450,27,423,0.8,452,441,10,1,361.6,352.8
+2026-11-30,ELE-02,Módulo de control,Mañana,Avería,OK,450,50,400,0.65,512,494,16,2,332.8,321.1
+2026-11-30,ELE-02,Módulo de control,Tarde,Avería,OK,450,69,381,0.65,482,474,6,2,313.3,308.1
+2026-11-30,ENS-03,Sensor industrial,Mañana,Falta de material,OK,450,34,416,1.1,319,310,7,2,350.9,341
+2026-11-30,ENS-03,Sensor industrial,Tarde,Cambio de formato,OK,450,53,397,1.1,332,323,5,4,365.2,355.3
